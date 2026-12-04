@@ -1,0 +1,12 @@
+编号,题名,作者,出处,年份,标识符,类型,许可/获取方式,本地文件名,阅读范围
+1,Roofline: an insightful visual performance model for multicore architectures,Williams S; Waterman A; Patterson D,Communications of the ACM 52(4):65-76,2009,DOI:10.1145/1498765.1498785,期刊,ACM DL 订阅,roofline_2009.pdf,全文
+2,GPTQ: accurate post-training quantization for generative pre-trained transformers,Frantar E; Ashkboos S; Hoefler T; Alistarh D,ICLR,2023,arXiv:2210.17323,会议,arXiv 开放获取,gptq_2023.pdf,全文
+3,AWQ: activation-aware weight quantization for on-device LLM compression and acceleration,Lin J; Tang J; Tang H; et al.,MLSys,2024,arXiv:2306.00978,会议,arXiv 开放获取,awq_2024.pdf,全文
+4,SmoothQuant: accurate and efficient post-training quantization for large language models,Xiao G; Lin J; Seznec M; et al.,ICML,2023,arXiv:2211.10438,会议,arXiv 开放获取,smoothquant_2023.pdf,全文
+5,QLoRA: efficient finetuning of quantized LLMs,Dettmers T; Pagnoni A; Holtzman A; Zettlemoyer L,NeurIPS,2023,arXiv:2305.14314,会议,arXiv 开放获取,qlora_2023.pdf,第 3 节 NF4
+6,Efficiently scaling transformer inference,Pope R; Douglas S; Chowdhery A; et al.,MLSys,2023,arXiv:2211.05102,会议,arXiv 开放获取,pope_2023.pdf,全文
+7,Efficient memory management for large language model serving with PagedAttention,Kwon W; Li Z; Zhuang S; et al.,SOSP,2023,DOI:10.1145/3600006.3613165,会议,ACM DL 订阅,paged_attention_2023.pdf,第 4-5 节
+8,llama.cpp: LLM inference in C/C++,Gerganov G; et al.,GitHub,2023-2026,github.com/ggml-org/llama.cpp,软件,MIT,llamacpp_repo.txt,源码与 docs/ 全文
+9,Qwen3 technical report,Qwen Team,arXiv,2025,arXiv:2505.09388,技术报告,arXiv 开放获取,qwen3_report_2025.pdf,第 2-3 节
+10,Gemma 3 technical report,Gemma Team,arXiv,2025,arXiv:2503.19786,技术报告,arXiv 开放获取,gemma3_report_2025.pdf,第 2 节
+11,GQA: training generalized multi-query transformer models from multi-head checkpoints,Ainslie J; Lee J; de Jong Z; et al.,EMNLP,2023,arXiv:2305.13245,会议,arXiv 开放获取,gqa_2023.pdf,全文

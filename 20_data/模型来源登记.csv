@@ -1,0 +1,11 @@
+模型,参数量,量化档位,来源仓库,文件名,文件体积/MB,下载日期,SHA-256,许可,备注
+Qwen3-0.6B,0.6B,Q4_K_M,HuggingFace Qwen/Qwen3-0.6B-GGUF,Qwen3-0.6B-Q4_K_M.gguf,397,,,Apache-2.0,估算体积待实测校准
+Qwen3-0.6B,0.6B,Q8_0,HuggingFace Qwen/Qwen3-0.6B-GGUF,Qwen3-0.6B-Q8_0.gguf,609.8,,,Apache-2.0,ModelScope 镜像实测存在同体积文件
+Qwen3-0.6B,0.6B,FP16,HuggingFace Qwen/Qwen3-0.6B-GGUF,Qwen3-0.6B-f16.gguf,1191,,,Apache-2.0,按参数量×2B 估算
+Qwen3-1.7B,1.7B,Q4_K_M,HuggingFace Qwen/Qwen3-1.7B-GGUF,Qwen3-1.7B-Q4_K_M.gguf,1055,,,Apache-2.0,按 4.9 bit/权重估算
+Qwen3-1.7B,1.7B,Q8_0,HuggingFace Qwen/Qwen3-1.7B-GGUF,Qwen3-1.7B-Q8_0.gguf,1760,,,Apache-2.0,按 8.1 bit/权重估算
+Gemma-3-1B,1B,Q4_0,HuggingFace google/gemma-3-1b-it-qat-q4_0-gguf,gemma-3-1b-it-q4_0.gguf,806,,,Gemma Terms of Use,需先接受许可并配置 HF_TOKEN
+,,,,,,,,,
+结构参数（取自官方 config.json，2026-12-04 核对）,层数,隐藏维度,查询头,键值头,头维度,词表,权重共享,中间维度
+Qwen3-0.6B,28,1024,16,8,128,151936,是,3072
+Qwen3-1.7B,28,2048,16,8,128,151936,是,6144
