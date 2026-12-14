@@ -6,13 +6,14 @@
 | --- | --- |
 | fork | `Allianlove/llama.cpp` |
 | 分支 | `feat/llama-bench-rss` |
-| 提交 | `fc4bd9d18` — `llama-bench : add --rss to report peak RSS`（带 `Assisted-by: Doubao`） |
-| 变更量 | `tools/llama-bench/llama-bench.cpp`，+98 / −2，单文件、单目的 |
+| 提交 | `a25cf5aa8` — `llama-bench : add --rss to report peak RSS`（带 `Assisted-by: Doubao`） |
+| 变更量 | `tools/llama-bench/llama-bench.cpp`，+105 / −2，单文件、单目的 |
 | base | `ggml-org/llama.cpp:master` @ `59b716523` |
-| 建 PR 入口 | https://github.com/Allianlove/llama.cpp/pull/new/feat/llama-bench-rss |
+| **PR** | **https://github.com/ggml-org/llama.cpp/pull/34641**（2026-12-14 创建，open） |
 
-已完成：代码、本地编译（MSVC 19.41 + CMake 4.4.4）、五种输出格式实测、提交信息改写并强推。
-未完成：GitHub 上点"Create pull request"，以及（按上游惯例）可能的先行 issue。
+已完成：代码（含 `rss_sampler` 析构兜底）、本地编译（MSVC 19.41 + CMake 4.4.4）、五种输出格式实测、提交信息按上游风格改写并强推、PR 已在上游创建。
+
+以下 1–5 节保留为过程记录；第 2、3 节的正文与 issue 草稿已经实际用于 #34641。#34641 创建时未附 issue，若维护者要求先走 issue，用第 3 节改写成 issue 再在 PR 里补 `Closes` 链接。
 
 ---
 

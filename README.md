@@ -7,7 +7,7 @@
 | 交付物 | 位置 |
 |---|---|
 | 核心仓库（代码与实验脚手架） | [Allianlove/llama.cpp](https://github.com/Allianlove/llama.cpp)，实验代码在 `lab/scaffold` 分支的 `lab/` 目录 |
-| 上游 PR（`llama-bench --rss`） | 分支 `feat/llama-bench-rss`，提交 `llama-bench : add --rss to report peak RSS`，全文见 `00_admin/PR_llama-bench-rss.md` |
+| 上游 PR（`llama-bench --rss`） | [#34641](https://github.com/ggml-org/llama.cpp/pull/34641)，分支 `feat/llama-bench-rss`，提交 `llama-bench : add --rss to report peak RSS`；起草记录见 `00_admin/PR_llama-bench-rss.md` |
 | 项目报告 | `40_report/02_实验报告_端侧小模型推理性能优化.pdf`（另附 `.docx` 源文件） |
 | 原始数据来源 | 本仓库 `20_data/`（数据、插图、模型来源登记） |
 
