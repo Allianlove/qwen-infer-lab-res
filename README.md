@@ -2,6 +2,15 @@
 
 「计算机组成原理」课程项目 **端侧小模型推理性能优化** 的资料与数据仓库。核心代码在 fork 的 [llama.cpp](https://github.com/Allianlove/llama.cpp) 仓库 `lab/` 目录下，本仓库只放不进入代码仓库的内容。
 
+## 交付物
+
+| 交付物 | 位置 |
+|---|---|
+| 核心仓库（代码与实验脚手架） | [Allianlove/llama.cpp](https://github.com/Allianlove/llama.cpp)，实验代码在 `lab/scaffold` 分支的 `lab/` 目录 |
+| 上游 PR（`llama-bench --rss`） | 分支 `feat/llama-bench-rss`，提交 `llama-bench : add --rss to report peak RSS`，全文见 `00_admin/PR_llama-bench-rss.md` |
+| 项目报告 | `40_report/02_实验报告_端侧小模型推理性能优化.pdf`（另附 `.docx` 源文件） |
+| 原始数据来源 | 本仓库 `20_data/`（数据、插图、模型来源登记） |
+
 ## 实验概况
 
 | 项 | 内容 |
@@ -17,10 +26,11 @@
 
 | 目录 | 内容 |
 |---|---|
-| `00_admin/` | 选题论证 |
+| `00_admin/` | 选题论证、上游 PR 的起草记录（正文、issue 草稿、提交步骤） |
 | `10_literature/` | 文献清单（含 DOI / arXiv 编号） |
 | `20_data/` | 模型权重来源登记、原始实验数据（`results/`）与报告插图（`figures/`） |
 | `30_logs/` | 实验日志模板与踩坑记录 |
+| `40_report/` | 实验报告 PDF（提交版）与 DOCX 源文件 |
 | `50_slides/` | 汇报提纲与答辩预备问题 |
 
 ## 实验矩阵
